@@ -1,0 +1,19 @@
+{
+    "tar":  "deploy/image/rsi-industrial-model-loop-20261125-v7.1.tar",
+    "size_mb":  67.95,
+    "sha256":  "0B91FB5FCC45334E4EF916025E527A0E0A29AF7FAE4FB32A80A8762A8AA624CA",
+    "notes":  [
+                  "Build id 20261125-v7.1; every round records [build=20261125-v7.1] and configuration.build_id for direct version confirmation.",
+                  "CONTEST_STRATEGY=experience-seeded; A/B/C official baseline checkpoints are inside the image.",
+                  "Selection policy: candidates are validated by the host and retain the current artifact when validation evidence does not support a replacement.",
+                  "Recovery policy: data-projection changes trigger bounded adaptation candidates, followed by stage-level stability checks.",
+                  "Per-dataset candidate counts are bounded; plans are validated, clamped and deduplicated before execution.",
+                  "Memory records stage history, recent decisions and data-projection changes. Prompt, response and memory snapshots are written to trace.",
+                  "Plan and decision outputs are bounded and use structured JSON with deterministic fallback; failed calls use bounded retries.",
+                  "Official archives are read from _archive/vendor during the build (not stored in git).",
+                  "Verified: image app/ hashes match the worktree; describe/import OK; candidate limits [3,3,2]."
+              ],
+    "image":  "rsi-industrial-model-loop:20261125-v7.1",
+    "platform":  "linux/amd64",
+    "image_id":  "sha256:b081d66e73d4e26ce67f541b5cfdd2f866c4fad3ab9c19bd34db4ad923f7df95"
+}
